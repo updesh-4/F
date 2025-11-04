@@ -64,7 +64,7 @@ export default function FloodDetectionSystem() {
   const mapRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const API_BASE_URL = "http://localhost:8000";
+  const API_BASE_URL = "https://b-mgj5.onrender.com/";
 
   // API calls
   const callAPI = async (endpoint: string, data: any) => {
